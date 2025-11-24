@@ -1,5 +1,5 @@
 # Setting up encrypted Backup using Public Key Infrastructure
-In this test project I was responsible for the backup of a web server and a database server. The goal was to implement an automatic, regular, and encrypted backup solution based on Public Key Infrastructure (PKI). For this purpose, I used Bacula, a tool designed for enterprise environments. The OS was Ubuntu Server 24.04.3, run on a VM using the VMWare hypervisor.
+In this test project I was responsible for the backup of a web server and a database server. The goal was to implement an automatic, regular, and encrypted backup solution based on Public Key Infrastructure (PKI). For this purpose, I used [Bacula](https://www.bacula.org/), a tool designed for enterprise environments. The OS was Ubuntu Server 24.04.3, run on a VM using the VMWare hypervisor.
 
 ## Installation and Basic Configuration
 I installed and configured Bacula on a dedicated backup server (under /etc/bacula/). The configurations were done using nano in the following components:
